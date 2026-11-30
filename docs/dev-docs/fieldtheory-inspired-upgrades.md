@@ -641,7 +641,7 @@ The extension already has rate-limit and error guards. Add:
 
 **File:** `apps/web/src/lib/grok.ts` (lines 46-78)
 
-- `autoTagBookmark()` sends every bookmark to Grok (`grok-3-mini`) for classification.
+- `autoTagBookmark()` sends every bookmark to Grok (`grok-4.5`) for classification.
 - Uses a 58-tag taxonomy (line 46-59).
 - Costs ~$0.001-0.005 per bookmark (token cost for the prompt + response).
 - Called in background sync (line 70 of `sync/background/route.ts`) for every newly inserted bookmark — sequentially.
