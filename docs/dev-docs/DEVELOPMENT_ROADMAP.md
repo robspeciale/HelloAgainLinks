@@ -302,7 +302,7 @@ Evidence-gated detail lives in `halbrain/knowledge/features.md`.
   - [x] Add rate limiting — *quota system: `lib/quota.ts` `enforceQuota()` + atomic `consume_quota` RPC (migration 011), per-plan windows (`packages/shared/src/plans.ts`) + platform-wide daily circuit breaker; fails closed; emits `Retry-After`. **Retry/backoff: not built** — every client throws on first non-2xx*
   - [ ] Add response caching layer — *not built; only passive xAI-side prompt caching (reported, not managed)*
   - [x] Add cost tracking — *`lib/llm-usage.ts` logs structured per-call token + USD lines (prefers xAI billed cost ticks), wired into both call paths. ⚠ three unmetered/unlogged paths: `/api/ai/assistant`, `/api/ai/duplicate-check`, `blend-engine.ts` (defect #8)*
-  - [x] Create environment config for API keys and model selection — *⚠ `blend-engine.ts` defaults to decommissioned `grok-3` when `GROK_MODEL_FULL` unset*
+  - [x] Create environment config for API keys and model selection — *`blend-engine.ts` defaults to `grok-4.5` when `GROK_MODEL_FULL` unset*
 
 ### 2.2 Auto-Tagging System
 
