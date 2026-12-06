@@ -6,6 +6,7 @@ dist/
 .env.local
 *.tsbuildinfo
 .vercel
+.claude/settings.local.json
 temp/.claude/settings.local.json
 .worktrees/
 .superpowers/
